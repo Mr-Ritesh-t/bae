@@ -1,26 +1,43 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #DFF3FF; /* Soft Blue default bg */
+  --foreground: #5B6B7A; /* Light gray-blue text */
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-sky-blue: #87CEEB;
+  --color-light-blue: #BDE7FF;
+  --color-soft-blue: #DFF3FF;
+  --color-white: #FFFFFF;
+  --color-deep-blue: #245A8D;
+  --color-soft-pink: #F5AFC4;
+  --color-gray-blue: #5B6B7A;
+  
+  --font-sans: 'Inter', sans-serif;
+  --font-handwriting: 'Caveat', cursive;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Custom scrollbar to keep it clean */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #BDE7FF;
+  border-radius: 10px;
+}
+
+/* Common gradient background for full screen sections */
+.sky-gradient {
+  background: linear-gradient(180deg, #DFF3FF 0%, #FFFFFF 100%);
 }

@@ -2,7 +2,7 @@
 
 import { PageTransition } from "@/components/layout/PageTransition";
 import { Heart } from "lucide-react";
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 
 export default function Importance() {
   const reasons = [
@@ -13,7 +13,7 @@ export default function Importance() {
     "You became someone I genuinely care about, deeply."
   ];
 
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     show: {
       opacity: 1,
@@ -21,7 +21,7 @@ export default function Importance() {
     }
   };
 
-  const itemVariants = {
+  const itemVariants: Variants = {
     hidden: { opacity: 0, x: -20 },
     show: { opacity: 1, x: 0, transition: { type: "spring", stiffness: 200, damping: 20 } }
   };
